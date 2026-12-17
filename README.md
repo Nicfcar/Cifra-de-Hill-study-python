@@ -71,7 +71,6 @@ O programa verifica a chave antes de usá-la e, quando ela é inválida, explica
 ├── exemplo.py        # demonstração interativa do ciclo completo
 ├── experimento1.py   # chave inválida e espaço nulo
 ├── experimento2.py   # padrões que vazam
-├── experimento3.py   # ataque com texto conhecido
 └── experimento4.py   # quantas chaves válidas existem
 ```
 
@@ -135,16 +134,6 @@ Consequência: duas mensagens diferentes viram o **mesmo** texto cifrado. Por ex
 Cifra `OLAOLAOLA` com a chave `3 3 2 5`. Com o enchimento, os blocos originais são `OL AO LA OL AX`, que viram `XF QS HW XF RL`.
 
 O bloco `OL` aparece duas vezes e gera o mesmo bloco cifrado `XF` nas duas. A cifra não esconde repetições alinhadas em blocos, e isso entrega estrutura da mensagem.
-
-### 3. Ataque com texto conhecido
-
-Se um atacante conhece alguns blocos do texto original e os blocos cifrados correspondentes, ele monta duas matrizes com esses blocos como colunas:
-
-$$C = K\,P \pmod{26} \quad\Longrightarrow\quad K = C\,P^{-1} \pmod{26}$$
-
-Quebrar a cifra vira resolver um sistema linear. Para funcionar, a matriz $P$ precisa ser invertível em módulo 26, então a escolha dos blocos conhecidos importa.
-
-<!-- CONFERIR antes de publicar: rode experimento3.py e veja se imprime "Ataque funcionou? : True". Se imprimir, pode acrescentar aqui uma frase com o resultado (chave real igual à recuperada). -->
 
 ### 4. Quantas chaves válidas existem?
 
