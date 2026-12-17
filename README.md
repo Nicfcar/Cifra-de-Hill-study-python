@@ -4,7 +4,7 @@ Implementação didática da **cifra de Hill**, um sistema clássico de criptogr
 
 Todas as contas centrais (multiplicação matriz × vetor, determinante, inversa modular e matriz inversa) foram escritas à mão, sem `numpy` e sem bibliotecas de criptografia, para deixar a matemática visível no código.
 
-> ⚠️ **Aviso de segurança:** a cifra de Hill serve para **estudo**. Ela é linear e vulnerável a ataques simples (veja o Experimento 3). **Não use este projeto para proteger informações reais.**
+> ⚠️ **Aviso:** a cifra de Hill serve para **estudo**. Ela é linear e vulnerável a ataques simples. **Não use este projeto para proteger informações reais.**
 
 ---
 
